@@ -1,0 +1,400 @@
+# =========================================================
+# GENERAL
+# =========================================================
+*.log
+*.tmp
+*.temp
+*.bak
+*.cache
+*.swp
+*.swo
+*.pid
+*.seed
+*.out
+*.err
+*.stackdump
+
+# =========================================================
+# ENVIRONMENT VARIABLES / SECRETS
+# =========================================================
+.env
+.env.*
+!.env.example
+
+secrets.json
+appsettings.Development.json
+appsettings.Local.json
+
+# Azure / AWS / GCP credentials
+.azure/
+.aws/
+.gcp/
+
+*.pem
+*.key
+*.pfx
+*.cer
+*.crt
+
+# =========================================================
+# NODE.JS / REACT
+# =========================================================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Build outputs
+dist/
+build/
+.next/
+out/
+coverage/
+
+# Vite
+.vite/
+
+# React Native / Expo
+.expo/
+.expo-shared/
+
+# Parcel
+.cache/
+
+# Turborepo
+.turbo/
+
+# ESLint cache
+.eslintcache
+
+# =========================================================
+# ASP.NET / C#
+# =========================================================
+bin/
+obj/
+
+*.user
+*.rsuser
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Rider
+.idea/
+
+# Test Results
+TestResults/
+*.trx
+
+# Publish outputs
+publish/
+artifacts/
+
+# ASP.NET Scaffolding
+ScaffoldingReadMe.txt
+
+# IIS / IIS Express
+.vs/
+iisexpress/
+*.dbmdl
+
+# NuGet
+*.nupkg
+packages/
+!packages/build/
+.nuget/
+
+# Entity Framework
+*.edmx.diagram
+
+# Optional
+**/Migrations/
+
+# =========================================================
+# PYTHON / AI LAYER
+# =========================================================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environments
+venv/
+env/
+ENV/
+.venv/
+
+# Python Packaging
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Pytest
+.pytest_cache/
+
+# Mypy
+.mypy_cache/
+
+# Ruff
+.ruff_cache/
+
+# Pyright
+.pyright/
+
+# Coverage
+.coverage
+htmlcov/
+
+# ML Models / Datasets
+checkpoints/
+datasets/
+data/raw/
+data/cache/
+
+# Large AI Artifacts
+*.h5
+*.pt
+*.pth
+*.onnx
+*.joblib
+*.pickle
+*.pkl
+
+# =========================================================
+# DATABASES
+# =========================================================
+
+# SQLite
+*.sqlite
+*.sqlite3
+*.db
+*.db-shm
+*.db-wal
+
+# MongoDB
+mongo-data/
+mongodb-data/
+
+# PostgreSQL
+postgres-data/
+pgdata/
+
+# SQL Server LocalDB
+*.mdf
+*.ldf
+
+# Redis
+dump.rdb
+appendonly.aof
+
+# =========================================================
+# DOCKER / CONTAINERS
+# =========================================================
+docker-compose.override.yml
+*.pid
+
+# Docker volumes
+docker-data/
+volumes/
+
+# =========================================================
+# CLOUD / DEPLOYMENT
+# =========================================================
+
+# Azure
+.azure/
+.publishsettings
+
+# AWS
+.aws-sam/
+.serverless/
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Kubernetes
+*.kubeconfig
+
+# Deployment artifacts
+deploy/
+release/
+
+# =========================================================
+# SOCKET.IO / REALTIME
+# =========================================================
+socket.io-debug.log*
+
+# =========================================================
+# REDIS
+# =========================================================
+redis-data/
+
+# =========================================================
+# TESTING
+# =========================================================
+coverage/
+coverage.xml
+lcov.info
+
+# Cypress
+cypress/videos/
+cypress/screenshots/
+
+# Playwright
+playwright-report/
+test-results/
+
+# =========================================================
+# FRONTEND STATIC FILES
+# =========================================================
+*.map
+
+# =========================================================
+# IDEs
+# =========================================================
+
+# VS Code
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+
+# Visual Studio
+.vs/
+
+# JetBrains
+.idea/
+
+# PyCharm
+*.iml
+
+# =========================================================
+# OS FILES
+# =========================================================
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# macOS
+.DS_Store
+
+# Linux
+*~
+
+# =========================================================
+# FILE STORAGE / USER UPLOADS
+# =========================================================
+uploads/
+attachments/
+temp-uploads/
+
+# =========================================================
+# GENERATED REPORTS / EXPORTS
+# =========================================================
+reports/
+exports/
+generated/
+
+# =========================================================
+# SECURITY / TOKENS
+# =========================================================
+jwt-secret.txt
+token.txt
+tokens/
+keys/
+
+# =========================================================
+# DOCUMENTATION / DESIGN TOOLS
+# =========================================================
+
+# Microsoft Office Temporary Files
+~$*.docx
+~$*.xlsx
+~$*.pptx
+
+# Word / Excel / PowerPoint autosave & temp
+*.tmp
+*.wbk
+
+# Draw.io
+*.drawio.bkp
+*.drawio.dtmp
+
+# PlantUML
+*.pu.out
+*.plantuml.png
+*.plantuml.svg
+
+# ERD Plus exports (optional generated files)
+erd-export/
+erd-temp/
+
+# Figma
+figma-export/
+figma-temp/
+
+# Adobe XD
+*.xd~
+adobe-xd-temp/
+xd-export/
+
+# Generated diagrams/images
+diagrams/export/
+diagrams/generated/
+
+# PDF exports
+exports/pdf/
+*.pdf.bak
+
+# =========================================================
+# OPTIONAL: KEEP THESE TRACKED
+# =========================================================
+!README.md
+!.gitignore
+!docker-compose.yml
+!.env.example
+
+# =========================================================
+# OPTIONAL IF USING MONOREPO
+# =========================================================
+.pnpm-store/
+.nx/
+lerna-debug.log*
+
+# =========================================================
+# OPTIONAL AI EXPERIMENT TRACKING
+# =========================================================
+mlruns/
+wandb/
+
+# =========================================================
+# OPTIONAL CACHE
+# =========================================================
+.cache-loader/
+.sass-cache/
