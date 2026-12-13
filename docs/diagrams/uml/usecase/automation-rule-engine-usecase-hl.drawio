@@ -1,0 +1,70 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="uRT1TriINdZ_xrCq2DBp">
+    <mxGraphModel dx="1054" dy="547" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="Um0_jhf7QfoNrLlIUPWR-5" edge="1" parent="1" source="Um0_jhf7QfoNrLlIUPWR-1" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;endArrow=none;endFill=0;fontColor=#3A4F78;strokeColor=#5876B0;strokeWidth=1.25;" target="Um0_jhf7QfoNrLlIUPWR-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Um0_jhf7QfoNrLlIUPWR-12" edge="1" parent="1" source="Um0_jhf7QfoNrLlIUPWR-1" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;endArrow=none;endFill=0;fontColor=#3A4F78;strokeColor=#5876B0;strokeWidth=1.25;" target="Um0_jhf7QfoNrLlIUPWR-11">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Um0_jhf7QfoNrLlIUPWR-16" edge="1" parent="1" source="Um0_jhf7QfoNrLlIUPWR-1" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;endArrow=none;endFill=0;fontColor=#3A4F78;strokeColor=#5876B0;strokeWidth=1.25;" target="Um0_jhf7QfoNrLlIUPWR-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Um0_jhf7QfoNrLlIUPWR-1" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;labelPerimeter=1;strokeWidth=1;fontSize=13;labelBackgroundColor=none;fillColor=#E8F0FE;strokeColor=#7DA2EC;fontColor=#16294D;" value="Admin" vertex="1">
+          <mxGeometry height="60" width="30" x="180" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="Um0_jhf7QfoNrLlIUPWR-4" edge="1" parent="1" source="Um0_jhf7QfoNrLlIUPWR-2" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;dashed=1;fontColor=#3A4F78;strokeColor=#5876B0;strokeWidth=1.25;" target="Um0_jhf7QfoNrLlIUPWR-3" value="&amp;lt;&amp;lt;include&amp;gt;&amp;gt;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Um0_jhf7QfoNrLlIUPWR-19" edge="1" parent="1" source="Um0_jhf7QfoNrLlIUPWR-2" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;exitX=1;exitY=1;exitDx=0;exitDy=0;endArrow=none;endFill=0;startArrow=classic;startFill=1;dashed=1;strokeColor=#5876B0;fontColor=#3A4F78;strokeWidth=1.25;" target="Um0_jhf7QfoNrLlIUPWR-9" value="&amp;lt;&amp;lt;extend&amp;gt;&amp;gt;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Um0_jhf7QfoNrLlIUPWR-3" parent="1" style="ellipse;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#E8F0FE;strokeColor=#7DA2EC;fontColor=#16294D;strokeWidth=1;fontSize=13;" value="Campaign must be created and has rule configurations" vertex="1">
+          <mxGeometry height="80" width="200" x="470" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="Um0_jhf7QfoNrLlIUPWR-10" edge="1" parent="1" source="Um0_jhf7QfoNrLlIUPWR-9" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;dashed=1;fontColor=#3A4F78;strokeColor=#5876B0;strokeWidth=1.25;" target="Um0_jhf7QfoNrLlIUPWR-6" value="&amp;lt;&amp;lt;extend&amp;gt;&amp;gt;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Um0_jhf7QfoNrLlIUPWR-9" parent="1" style="ellipse;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#E8F0FE;strokeColor=#7DA2EC;fontColor=#16294D;strokeWidth=1;fontSize=13;" value="Campaigns which are active or behaved unexpectedly" vertex="1">
+          <mxGeometry height="70" width="200" x="470" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="Um0_jhf7QfoNrLlIUPWR-13" edge="1" parent="1" source="Um0_jhf7QfoNrLlIUPWR-11" style="edgeStyle=none;curved=0;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;dashed=1;fontColor=#3A4F78;strokeColor=#5876B0;strokeWidth=1.25;" target="Um0_jhf7QfoNrLlIUPWR-3" value="&amp;lt;&amp;lt;include&amp;gt;">
+          <mxGeometry relative="1" x="-0.7446" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="700" y="380" />
+              <mxPoint x="700" y="230" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Um0_jhf7QfoNrLlIUPWR-22" parent="1" style="swimlane;swimlaneCorners=1;startSize=0;verticalAlign=bottom;fillColor=#F6F9FF;strokeColor=#C4D4F4;fontColor=#16294D;strokeWidth=1;fontSize=13;" value="Automation Rule Engine" vertex="1">
+          <mxGeometry height="290" width="450" x="260" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="Um0_jhf7QfoNrLlIUPWR-6" parent="Um0_jhf7QfoNrLlIUPWR-22" style="ellipse;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#E8F0FE;strokeColor=#7DA2EC;fontColor=#16294D;strokeWidth=1;fontSize=13;" value="Check Logs" vertex="1">
+          <mxGeometry height="40" width="90" x="20" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="Um0_jhf7QfoNrLlIUPWR-2" parent="Um0_jhf7QfoNrLlIUPWR-22" style="ellipse;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#E8F0FE;strokeColor=#7DA2EC;fontColor=#16294D;strokeWidth=1;fontSize=13;" value="Monitor Rules" vertex="1">
+          <mxGeometry height="40" width="90" x="20" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Um0_jhf7QfoNrLlIUPWR-11" parent="Um0_jhf7QfoNrLlIUPWR-22" style="ellipse;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#E8F0FE;strokeColor=#7DA2EC;fontColor=#16294D;strokeWidth=1;fontSize=13;" value="Edit Rules Configurations" vertex="1">
+          <mxGeometry height="40" width="100" x="20" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="Um0_jhf7QfoNrLlIUPWR-17" parent="Um0_jhf7QfoNrLlIUPWR-22" style="ellipse;whiteSpace=wrap;html=1;strokeWidth=1;fontSize=13;labelBackgroundColor=none;fillColor=#E8F0FE;strokeColor=#7DA2EC;fontColor=#16294D;" value="Send note to creator to alter configurations and send recent logs report." vertex="1">
+          <mxGeometry height="70" width="220" x="220" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="Um0_jhf7QfoNrLlIUPWR-21" edge="1" parent="Um0_jhf7QfoNrLlIUPWR-22" source="Um0_jhf7QfoNrLlIUPWR-17" style="edgeStyle=none;curved=0;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;dashed=1;strokeColor=#5876B0;fontColor=#3A4F78;strokeWidth=1.25;" target="Um0_jhf7QfoNrLlIUPWR-11" value="&amp;lt;&amp;lt;extend&amp;gt;&amp;gt;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="70" y="245" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

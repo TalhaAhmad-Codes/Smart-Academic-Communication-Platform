@@ -1,0 +1,48 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="TpXQPwPgSPMGHjPcBFpD">
+    <mxGraphModel dx="1340" dy="617" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="wibN5t_gbUXh9YyonJxH-10" edge="1" parent="1" source="wibN5t_gbUXh9YyonJxH-1" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;endArrow=none;endFill=0;fontColor=#3A4F78;strokeColor=#5876B0;strokeWidth=1.25;" target="wibN5t_gbUXh9YyonJxH-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wibN5t_gbUXh9YyonJxH-1" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;labelPerimeter=1;strokeWidth=1;fontSize=13;labelBackgroundColor=none;fillColor=#E8F0FE;strokeColor=#7DA2EC;fontColor=#16294D;" value="User" vertex="1">
+          <mxGeometry height="60" width="30" x="-104" y="112" as="geometry" />
+        </mxCell>
+        <mxCell id="wibN5t_gbUXh9YyonJxH-4" edge="1" parent="1" source="wibN5t_gbUXh9YyonJxH-2" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;fontColor=#3A4F78;strokeColor=#5876B0;strokeWidth=1.25;" target="wibN5t_gbUXh9YyonJxH-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wibN5t_gbUXh9YyonJxH-2" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;labelPerimeter=1;strokeWidth=1;fontSize=13;labelBackgroundColor=none;fillColor=#E8F0FE;strokeColor=#7DA2EC;fontColor=#16294D;" value="Admin" vertex="1">
+          <mxGeometry height="43" width="25" x="-200" y="75.5" as="geometry" />
+        </mxCell>
+        <mxCell id="wibN5t_gbUXh9YyonJxH-5" edge="1" parent="1" source="wibN5t_gbUXh9YyonJxH-3" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;fontColor=#3A4F78;strokeColor=#5876B0;strokeWidth=1.25;" target="wibN5t_gbUXh9YyonJxH-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wibN5t_gbUXh9YyonJxH-3" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;labelPerimeter=1;strokeWidth=1;fontSize=13;labelBackgroundColor=none;fillColor=#E8F0FE;strokeColor=#7DA2EC;fontColor=#16294D;" value="Faculty" vertex="1">
+          <mxGeometry height="43" width="25" x="-200" y="165.5" as="geometry" />
+        </mxCell>
+        <mxCell id="wibN5t_gbUXh9YyonJxH-9" edge="1" parent="1" source="wibN5t_gbUXh9YyonJxH-6" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;dashed=1;fontColor=#3A4F78;strokeColor=#5876B0;strokeWidth=1.25;" target="wibN5t_gbUXh9YyonJxH-7" value="&amp;lt;&amp;lt;include&amp;gt;&amp;gt;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wibN5t_gbUXh9YyonJxH-6" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;labelBackgroundColor=none;fillColor=#E8F0FE;strokeColor=#7DA2EC;fontColor=#16294D;strokeWidth=1;fontSize=13;" value="Spam Filteration" vertex="1">
+          <mxGeometry height="47" width="103" x="-3" y="118.5" as="geometry" />
+        </mxCell>
+        <mxCell id="wibN5t_gbUXh9YyonJxH-7" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;labelBackgroundColor=none;fillColor=#E8F0FE;strokeColor=#7DA2EC;fontColor=#16294D;strokeWidth=1;fontSize=13;" value="Received via Queries" vertex="1">
+          <mxGeometry height="47" width="103" x="166" y="172" as="geometry" />
+        </mxCell>
+        <mxCell id="wibN5t_gbUXh9YyonJxH-14" edge="1" parent="1" source="wibN5t_gbUXh9YyonJxH-12" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;dashed=1;strokeColor=#5876B0;fontColor=#3A4F78;strokeWidth=1.25;" target="wibN5t_gbUXh9YyonJxH-6" value="&amp;lt;&amp;lt;extend&amp;gt;&amp;gt;">
+          <mxGeometry relative="1" x="0.0574" y="-12" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="wibN5t_gbUXh9YyonJxH-12" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;strokeWidth=1;fontSize=13;labelBackgroundColor=none;fillColor=#E8F0FE;strokeColor=#7DA2EC;fontColor=#16294D;" value="Remove Spam Message" vertex="1">
+          <mxGeometry height="47" width="120" x="157.5" y="67" as="geometry" />
+        </mxCell>
+        <mxCell id="wibN5t_gbUXh9YyonJxH-15" parent="1" style="swimlane;swimlaneCorners=1;startSize=0;verticalAlign=bottom;fillColor=#F6F9FF;strokeColor=#C4D4F4;fontColor=#16294D;strokeWidth=1;fontSize=13;" value="Spam Filtering" vertex="1">
+          <mxGeometry height="165" width="293" x="-9" y="61" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

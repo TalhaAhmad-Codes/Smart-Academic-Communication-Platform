@@ -1,0 +1,109 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="T7lnuTQ69uLnC8H5diht">
+    <mxGraphModel dx="940" dy="617" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="lAwSnys2qkZROIokamoY-6" edge="1" parent="1" source="lAwSnys2qkZROIokamoY-1" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;dashed=1;endArrow=none;endFill=0;entryX=0.226;entryY=1.023;entryDx=0;entryDy=0;entryPerimeter=0;" target="lAwSnys2qkZROIokamoY-21" value="[if valid credit card]">
+          <mxGeometry relative="1" x="0.4578" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="120" y="530" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lAwSnys2qkZROIokamoY-1" parent="1" style="html=1;whiteSpace=wrap;strokeWidth=1;fontSize=13;labelBackgroundColor=none;" value="Obj : Class (A)" vertex="1">
+          <mxGeometry height="40" width="80" x="80" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="lAwSnys2qkZROIokamoY-9" edge="1" parent="1" source="lAwSnys2qkZROIokamoY-2" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0;exitDx=0;exitDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="360" y="100" />
+            </Array>
+            <mxPoint x="390" y="100" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lAwSnys2qkZROIokamoY-18" edge="1" parent="1" source="lAwSnys2qkZROIokamoY-2" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;endArrow=none;endFill=0;dashed=1;entryX=0.874;entryY=1.017;entryDx=0;entryDy=0;entryPerimeter=0;" target="lAwSnys2qkZROIokamoY-21">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="320" y="520" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lAwSnys2qkZROIokamoY-2" parent="1" style="html=1;whiteSpace=wrap;strokeWidth=1;fontSize=13;labelBackgroundColor=none;" value="&lt;u&gt;Obj : Class (B)&lt;/u&gt;" vertex="1">
+          <mxGeometry height="40" width="80" x="280" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="lAwSnys2qkZROIokamoY-14" edge="1" parent="1" source="lAwSnys2qkZROIokamoY-3" style="edgeStyle=sequenceEdgeStyle;curved=0;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;libavoidRouting=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="lAwSnys2qkZROIokamoY-12" value="creditAccount()">
+          <mxGeometry relative="1" y="-10" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="320" y="319.9999999999999" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lAwSnys2qkZROIokamoY-3" parent="1" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};strokeWidth=1;fontSize=13;labelBackgroundColor=none;" value="" vertex="1">
+          <mxGeometry height="80" width="10" x="115" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="lAwSnys2qkZROIokamoY-8" edge="1" parent="1" source="lAwSnys2qkZROIokamoY-4" style="edgeStyle=sequenceEdgeStyle;curved=0;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;libavoidRouting=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;endArrow=none;endFill=0;startArrow=classic;startFill=1;" value="message()">
+          <mxGeometry relative="1" x="-0.0256" y="-10" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="120" y="210" />
+            </Array>
+            <mxPoint x="120" y="210" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lAwSnys2qkZROIokamoY-11" edge="1" parent="1" source="lAwSnys2qkZROIokamoY-4" style="edgeStyle=sequenceEdgeStyle;curved=0;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;libavoidRouting=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="lAwSnys2qkZROIokamoY-3" value="response()">
+          <mxGeometry relative="1" x="-0.0243" y="-15" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="130" y="319.9999999999999" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lAwSnys2qkZROIokamoY-4" parent="1" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};strokeWidth=1;fontSize=13;labelBackgroundColor=none;" value="" vertex="1">
+          <mxGeometry height="80" width="10" x="315" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="lAwSnys2qkZROIokamoY-10" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Lifeline" vertex="1">
+          <mxGeometry height="30" width="60" x="395" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="lAwSnys2qkZROIokamoY-12" parent="1" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};strokeWidth=1;fontSize=13;labelBackgroundColor=none;fillColor=light-dark(#FFFFFF,#FFFFFF);" value="" vertex="1">
+          <mxGeometry height="80" width="10" x="315" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="lAwSnys2qkZROIokamoY-19" edge="1" parent="1" source="lAwSnys2qkZROIokamoY-15" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0;exitDx=0;exitDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="280" y="280" />
+            </Array>
+            <mxPoint x="255" y="279.9999999999999" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lAwSnys2qkZROIokamoY-15" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="[deposit &amp;gt; 0]" vertex="1">
+          <mxGeometry height="20" width="70" x="185" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="lAwSnys2qkZROIokamoY-20" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Guard" vertex="1">
+          <mxGeometry height="20" width="60" x="200" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="lAwSnys2qkZROIokamoY-21" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;" value="alt" vertex="1">
+          <mxGeometry height="130" width="310" x="50" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="lAwSnys2qkZROIokamoY-22" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;" value="payByCard()">
+          <mxGeometry height="50" relative="1" width="50" y="-10" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="120" y="420" as="sourcePoint" />
+            <mxPoint x="320" y="420" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lAwSnys2qkZROIokamoY-23" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;exitX=0.003;exitY=0.549;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.997;entryY=0.536;entryDx=0;entryDy=0;entryPerimeter=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="51.86000000000006" y="451.6899999999999" as="sourcePoint" />
+            <mxPoint x="360.00000000000017" y="449.99999999999983" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lAwSnys2qkZROIokamoY-24" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;" value="payByCash()">
+          <mxGeometry height="50" relative="1" width="50" y="-10" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="120" y="470" as="sourcePoint" />
+            <mxPoint x="320" y="470" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
