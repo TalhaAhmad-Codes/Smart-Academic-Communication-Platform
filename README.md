@@ -77,61 +77,75 @@ especially on student queries.
 
 ![system-components-diagram](/docs/diagrams/Smart%20Academic%20Communication%20Platform%20Diagram.png)
 
-## 4. Tools & Technologies Used
+## 4. Tools & Technologies
 
-### 4.1 Development Tools:
-The following IDEs provide strong support for specific development goals:
-- Visual Studio Code / Visual Studio
-- Pycharm
+### 4.1 IDEs & Editors
+![Visual Studio Code](https://img.shields.io/badge/Visual%20Studio%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Visual Studio](https://img.shields.io/badge/Visual%20Studio-5C2D91?style=for-the-badge&logo=visualstudio&logoColor=white)
+![PyCharm](https://img.shields.io/badge/PyCharm-000000?style=for-the-badge&logo=pycharm&logoColor=white)
+![Jupyter Notebook](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
 
-The following tools provide user-friendly platform for API testing:
-- Swagger / Postman
+### 4.2 Frontend
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+![Zustand](https://img.shields.io/badge/Zustand-443E38?style=for-the-badge&logo=react&logoColor=white)
+![Chart.js](https://img.shields.io/badge/Chart.js-FF6384?style=for-the-badge&logo=chartdotjs&logoColor=white)
+<!-- ![Material UI](https://img.shields.io/badge/Material--UI-0081CB?style=for-the-badge&logo=material-ui&logoColor=white) -->
+<!-- ![Redux](https://img.shields.io/badge/Redux-593D88?style=for-the-badge&logo=redux&logoColor=white) -->
+<!-- ![Recharts](https://img.shields.io/badge/Recharts-22B5BF?style=for-the-badge&logo=react&logoColor=white) -->
+<!-- ![Bootstrap](https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white) -->
 
-The following tools provide strong support for version control to handle different conflicts while building the project:
-- Git / GitHub
+### 4.3 Backend
+![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
+![ASP.NET Core Web APIs](https://img.shields.io/badge/ASP.NET%20Core%20Web%20API-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![Entity Framework](https://img.shields.io/badge/Entity%20Framework-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![Hangfire](https://img.shields.io/badge/Hangfire-005596?style=for-the-badge&logo=dotnet&logoColor=white)
+![SignalR](https://img.shields.io/badge/SignalR-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+<!-- ![Quartz.NET](https://img.shields.io/badge/Quartz.NET-21759B?style=for-the-badge&logo=dotnet&logoColor=white) -->
 
-The following tools will be used for project management, designing and documentation writing:
-- Jira / Trello / MS Project
-- MS Office
-- Draw.io, PlantUML, ERD Plus
-- Figma / Adobe XD
+### 4.4 AI & Data Layer
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Scikit-Learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![RAG / LLMs](https://img.shields.io/badge/RAG%20%2F%20LLMs-412991?style=for-the-badge&logo=openai&logoColor=white)
 
-### 4.2 Technologies:
+### 4.5 Database
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+<!-- ![Azure SQL](https://img.shields.io/badge/Azure%20SQL-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white) -->
 
-The technology will be used for frontend development, which provides responsive and interactive user interfaces, is:
-- React
-- TailwindCSS / Bootstrap / Material UI
-- Redux / Zustand
-- Charts.js / Recharts
+### 4.6 APIs, Version Control & Project Management
+![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Trello](https://img.shields.io/badge/Trello-0052CC?style=for-the-badge&logo=trello&logoColor=white)
+![MS Office](https://img.shields.io/badge/MS%20Office-D83B01?style=for-the-badge&logo=microsoftoffice&logoColor=white)
+<!-- ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) -->
+<!-- ![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white) -->
+<!-- ![MS Project](https://img.shields.io/badge/MS%20Project-217346?style=for-the-badge&logo=microsoft&logoColor=white) -->
 
-The technologies will be used for creating scalable and large backend system and ML models, are:
-- Backend
-    - C#
-    - ASP.NET Core Web APIs
-    - Entity Framework
-    - Hangfire / Quartz.NET
-    - SignalR
-    - Redis
-- AI Layer
-    - Python
-    - FastAPI / Flask
-    - Pandas / Numpy
-    - Sci-kit Learn
-    - RAG / LLMs
-    - Jupyter Notebook
-
-The database management system that will be used in this project is:
-- PostgreSQL / Azure SQL
+### 4.7 Design & System Architecture
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+![Adobe XD](https://img.shields.io/badge/Adobe%20XD-FF61F6?style=for-the-badge&logo=adobexd&logoColor=white)
+![Draw.io](https://img.shields.io/badge/Draw.io-F08705?style=for-the-badge&logo=diagramsdotnet&logoColor=white)
+![PlantUML](https://img.shields.io/badge/PlantUML-77A832?style=for-the-badge&logo=uml&logoColor=white)
+![ERD Plus](https://img.shields.io/badge/ERD%20Plus-2B579A?style=for-the-badge&logo=databricks&logoColor=white)
 
 ## 5. Project's Association
 
-We're working in this project as our FYP which is associated with University of the Punjab, Lahore. We're final year students of Bachelor's of Science in Computer Science (BSCS). We're very motivated, excited and ambitious to complete this project with all skills and efforts we can put on it. We'll hope to get recognized as one of top FYP groups in our college (Govt. Graduate College of Science, Wahdat Road, Lahore) which is affiliated with University of the Punjab.
+We're working in this project as our FYP which is associated with [University of the Punjab, Lahore](https://pu.edu.pk/). We're final year students of Bachelor's of Science in Computer Science (BSCS). We're very motivated, excited and ambitious to complete this project with all skills and efforts we can put on it. We're aiming to get recognized as one of top FYP groups in [Govt. Graduate College of Science, Wahdat Road, Lahore](https://sites.google.com/gcslahore.edu.pk/ggcs/) which is affiliated with University of the Punjab.
 
 ## 6. Our Team
 
 | Name | Roles | Profiles |
 |-|-|-|
 | **Talha Ahmad** | *Founder & Team Lead, Backend Engineer, Documentation Writer* | [Email](mailto:talha.ahmad.tech@gmail.com), [GitHub](https://github.com/TalhaAhmad-Codes), [LinkedIn](https://www.linkedin.com/in/talha-ahmad-tech/), [Instagram](https://www.instagram.com/talhaahmadtech/), [Facebook](https://www.facebook.com/profile.php?id=61585650534820) |
-| **Hafiz Muhammad Raza** | *Frontend Developer, QA Testing* | [Email](mailto:), [GitHub](#), [LinkedIn](#), [Instagram](#), [Facebook](#) |
-| **Furqan Moin** | *Frontend Developer, Design Engineer, Asst. Database Designer* | [Email](mailto:), [GitHub](#), [LinkedIn](#), [Instagram](#), [Facebook](#) |
-| **Areeb Siddiqui** | *AI/ML Engineer, QA Testing* | [Email](mailto:), [GitHub](#), [LinkedIn](#), [Instagram](#), [Facebook](#) |
+| **Hafiz Muhammad Raza** | *Frontend Developer, QA Testing* | [Email](mailto:hafizraza2911@gmail.com), [GitHub](https://github.com/Raza2911-rd), [LinkedIn](https://www.linkedin.com/in/raza-humayun-tech/), [Instagram](#), [Facebook](#) |
+| **Furqan Moin** | *Frontend Developer, Design Engineer, Asst. Database Designer* | [Email](mailto:furqanmoin213@gmail.com), [GitHub](https://github.com/furqanmoein), [LinkedIn](https://www.linkedin.com/in/furqan-moin-737a2828b/), [Instagram](#), [Facebook](#) |
+| **Areeb Siddiqui** | *AI/ML Engineer, QA Testing* | [Email](mailto:we.entertain.you2@gmail.com), [GitHub](https://github.com/Areeb-code), [LinkedIn](#), [Instagram](https://www.linkedin.com/in/areeb-siddiqui-ar-code/), [Facebook](#) |
