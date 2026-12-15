@@ -1,0 +1,71 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="eEXJH4wFfJK4lWjzp1XT">
+    <mxGraphModel dx="1367" dy="914" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="JYZfOQy2LBkLVOks1-f6-8" edge="1" parent="1" source="JYZfOQy2LBkLVOks1-f6-20" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;endArrow=none;endFill=0;strokeColor=#5876B0;fontColor=#3A4F78;strokeWidth=1.25;" target="JYZfOQy2LBkLVOks1-f6-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="JYZfOQy2LBkLVOks1-f6-14" edge="1" parent="1" source="JYZfOQy2LBkLVOks1-f6-1" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;endArrow=none;endFill=0;strokeColor=#5876B0;fontColor=#3A4F78;strokeWidth=1.25;" target="JYZfOQy2LBkLVOks1-f6-13">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="JYZfOQy2LBkLVOks1-f6-18" edge="1" parent="1" source="JYZfOQy2LBkLVOks1-f6-1" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;endArrow=none;endFill=0;strokeColor=#5876B0;fontColor=#3A4F78;strokeWidth=1.25;" target="JYZfOQy2LBkLVOks1-f6-17">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="JYZfOQy2LBkLVOks1-f6-1" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;labelPerimeter=1;strokeWidth=1;fontSize=13;labelBackgroundColor=none;fillColor=#E8F0FE;strokeColor=#7DA2EC;fontColor=#16294D;" value="User" vertex="1">
+          <mxGeometry height="60" width="30" x="-102" y="9" as="geometry" />
+        </mxCell>
+        <mxCell id="JYZfOQy2LBkLVOks1-f6-4" edge="1" parent="1" source="JYZfOQy2LBkLVOks1-f6-2" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;strokeColor=#5876B0;fontColor=#3A4F78;strokeWidth=1.25;" target="JYZfOQy2LBkLVOks1-f6-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="JYZfOQy2LBkLVOks1-f6-2" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;labelPerimeter=1;strokeWidth=1;fontSize=13;labelBackgroundColor=none;fillColor=#E8F0FE;strokeColor=#7DA2EC;fontColor=#16294D;" value="Faculty" vertex="1">
+          <mxGeometry height="44" width="23" x="-202" y="-30" as="geometry" />
+        </mxCell>
+        <mxCell id="JYZfOQy2LBkLVOks1-f6-6" edge="1" parent="1" source="JYZfOQy2LBkLVOks1-f6-3" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;strokeColor=#5876B0;fontColor=#3A4F78;strokeWidth=1.25;" target="JYZfOQy2LBkLVOks1-f6-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="JYZfOQy2LBkLVOks1-f6-3" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;labelPerimeter=1;strokeWidth=1;fontSize=13;labelBackgroundColor=none;fillColor=#E8F0FE;strokeColor=#7DA2EC;fontColor=#16294D;" value="Student" vertex="1">
+          <mxGeometry height="44" width="23" x="-202" y="69" as="geometry" />
+        </mxCell>
+        <mxCell id="JYZfOQy2LBkLVOks1-f6-11" edge="1" parent="1" source="JYZfOQy2LBkLVOks1-f6-7" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;dashed=1;strokeColor=#5876B0;fontColor=#3A4F78;strokeWidth=1.25;" target="JYZfOQy2LBkLVOks1-f6-9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="JYZfOQy2LBkLVOks1-f6-12" connectable="0" parent="JYZfOQy2LBkLVOks1-f6-11" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;fontColor=#3A4F78;" value="&amp;lt;&amp;lt;include&amp;gt;&amp;gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.4195" as="geometry">
+            <mxPoint x="15" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="JYZfOQy2LBkLVOks1-f6-7" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#E8F0FE;strokeColor=#7DA2EC;fontColor=#16294D;strokeWidth=1;fontSize=13;" value="Add event to calendar" vertex="1">
+          <mxGeometry height="50" width="108" y="14" as="geometry" />
+        </mxCell>
+        <mxCell id="JYZfOQy2LBkLVOks1-f6-9" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#E8F0FE;strokeColor=#7DA2EC;fontColor=#16294D;strokeWidth=1;fontSize=13;" value="Event details was added in campaign" vertex="1">
+          <mxGeometry height="50" width="123" x="225" y="14" as="geometry" />
+        </mxCell>
+        <mxCell id="JYZfOQy2LBkLVOks1-f6-15" edge="1" parent="1" source="JYZfOQy2LBkLVOks1-f6-13" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;dashed=1;strokeColor=#5876B0;fontColor=#3A4F78;strokeWidth=1.25;" target="JYZfOQy2LBkLVOks1-f6-7" value="&amp;lt;&amp;lt;include&amp;gt;&amp;gt;">
+          <mxGeometry relative="1" x="-0.2357" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="JYZfOQy2LBkLVOks1-f6-13" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#E8F0FE;strokeColor=#7DA2EC;fontColor=#16294D;strokeWidth=1;fontSize=13;" value="Get reminder before event starts" vertex="1">
+          <mxGeometry height="50" width="152.5" x="-22.25" y="127" as="geometry" />
+        </mxCell>
+        <mxCell id="JYZfOQy2LBkLVOks1-f6-19" edge="1" parent="1" source="JYZfOQy2LBkLVOks1-f6-17" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;dashed=1;strokeColor=#5876B0;fontColor=#3A4F78;strokeWidth=1.25;" target="JYZfOQy2LBkLVOks1-f6-7" value="&amp;lt;&amp;lt;include&amp;gt;&amp;gt;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="JYZfOQy2LBkLVOks1-f6-17" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#E8F0FE;strokeColor=#7DA2EC;fontColor=#16294D;strokeWidth=1;fontSize=13;" value="Remove event from calendar" vertex="1">
+          <mxGeometry height="50" width="122.5" x="-7.25" y="-99" as="geometry" />
+        </mxCell>
+        <mxCell id="JYZfOQy2LBkLVOks1-f6-21" edge="1" parent="1" source="JYZfOQy2LBkLVOks1-f6-1" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;endArrow=none;endFill=0;strokeColor=#5876B0;fontColor=#3A4F78;strokeWidth=1.25;" target="JYZfOQy2LBkLVOks1-f6-20" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-72" y="39" as="sourcePoint" />
+            <mxPoint y="39" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="JYZfOQy2LBkLVOks1-f6-20" parent="1" style="swimlane;swimlaneCorners=1;startSize=0;verticalAlign=bottom;fillColor=#F6F9FF;strokeColor=#C4D4F4;fontColor=#16294D;strokeWidth=1;fontSize=13;" value="Manage Calendar Events" vertex="1">
+          <mxGeometry height="290" width="386" x="-30" y="-106" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

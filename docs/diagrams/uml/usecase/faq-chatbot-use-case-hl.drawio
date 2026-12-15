@@ -1,0 +1,45 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="NxslVPDEYhi2OhzQ8LvD">
+    <mxGraphModel dx="652" dy="428" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="SjYJjutFvLu-9Pg9WbGR-3" edge="1" parent="1" source="SjYJjutFvLu-9Pg9WbGR-1" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;endArrow=none;endFill=0;strokeColor=#5876B0;fontColor=#3A4F78;strokeWidth=1.25;" target="SjYJjutFvLu-9Pg9WbGR-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="SjYJjutFvLu-9Pg9WbGR-1" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;labelPerimeter=1;strokeWidth=1;fontSize=13;labelBackgroundColor=none;fillColor=#E8F0FE;strokeColor=#7DA2EC;fontColor=#16294D;" value="Student" vertex="1">
+          <mxGeometry height="60" width="30" x="185" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="SjYJjutFvLu-9Pg9WbGR-6" edge="1" parent="1" source="SjYJjutFvLu-9Pg9WbGR-2" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;dashed=1;strokeColor=#5876B0;fontColor=#3A4F78;strokeWidth=1.25;" target="SjYJjutFvLu-9Pg9WbGR-4" value="&amp;lt;&amp;lt;include&amp;gt;&amp;gt;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="SjYJjutFvLu-9Pg9WbGR-2" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#E8F0FE;strokeColor=#7DA2EC;fontColor=#16294D;strokeWidth=1;fontSize=13;" value="Answered on FAQ" vertex="1">
+          <mxGeometry height="46" width="98" x="296" y="177" as="geometry" />
+        </mxCell>
+        <mxCell id="SjYJjutFvLu-9Pg9WbGR-4" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#E8F0FE;strokeColor=#7DA2EC;fontColor=#16294D;strokeWidth=1;fontSize=13;" value="Evaluated as FAQ" vertex="1">
+          <mxGeometry height="46" width="98" x="533" y="177" as="geometry" />
+        </mxCell>
+        <mxCell id="SjYJjutFvLu-9Pg9WbGR-9" edge="1" parent="1" source="SjYJjutFvLu-9Pg9WbGR-8" style="edgeStyle=none;curved=0;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;dashed=1;endArrow=none;endFill=0;startArrow=classic;startFill=1;strokeColor=#5876B0;fontColor=#3A4F78;strokeWidth=1.25;" target="SjYJjutFvLu-9Pg9WbGR-4" value="&amp;lt;&amp;lt;include&amp;gt;&amp;gt;">
+          <mxGeometry relative="1" x="0.1773" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="583.26" y="293.97" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SjYJjutFvLu-9Pg9WbGR-13" edge="1" parent="1" source="SjYJjutFvLu-9Pg9WbGR-11" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;dashed=1;strokeColor=#5876B0;fontColor=#3A4F78;strokeWidth=1.25;" target="SjYJjutFvLu-9Pg9WbGR-2" value="&amp;lt;&amp;lt;extend&amp;gt;&amp;gt;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="SjYJjutFvLu-9Pg9WbGR-11" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#E8F0FE;strokeColor=#7DA2EC;fontColor=#16294D;strokeWidth=1;fontSize=13;" value="Continue Conversation" vertex="1">
+          <mxGeometry height="46" width="98" x="296" y="273" as="geometry" />
+        </mxCell>
+        <mxCell id="SjYJjutFvLu-9Pg9WbGR-14" parent="1" style="swimlane;swimlaneCorners=1;startSize=0;verticalAlign=bottom;fillColor=#F6F9FF;strokeColor=#C4D4F4;fontColor=#16294D;strokeWidth=1;fontSize=13;" value="FAQ ChatBot" vertex="1">
+          <mxGeometry height="155" width="346" x="291" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="SjYJjutFvLu-9Pg9WbGR-8" parent="SjYJjutFvLu-9Pg9WbGR-14" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#E8F0FE;strokeColor=#7DA2EC;fontColor=#16294D;strokeWidth=1;fontSize=13;" value="Asks a common question" vertex="1">
+          <mxGeometry height="46" width="127" x="109.5" y="104" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

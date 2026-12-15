@@ -1,0 +1,135 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="9sSftmHcHcwT0OJVpwDl">
+    <mxGraphModel dx="1098" dy="456" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="ZpAMi364ARiRGHmZOTd--7" edge="1" parent="1" source="ZpAMi364ARiRGHmZOTd--1" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;endArrow=none;endFill=0;fontColor=#3A4F78;strokeColor=#5876B0;strokeWidth=1.25;" target="ZpAMi364ARiRGHmZOTd--4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ZpAMi364ARiRGHmZOTd--12" edge="1" parent="1" source="ZpAMi364ARiRGHmZOTd--1" style="edgeStyle=none;curved=0;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;endArrow=none;endFill=0;fontColor=#3A4F78;strokeColor=#5876B0;strokeWidth=1.25;" target="ZpAMi364ARiRGHmZOTd--10">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="200" y="150" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ZpAMi364ARiRGHmZOTd--21" edge="1" parent="1" source="ZpAMi364ARiRGHmZOTd--1" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;endArrow=none;endFill=0;fontColor=#3A4F78;strokeColor=#5876B0;strokeWidth=1.25;" target="ZpAMi364ARiRGHmZOTd--20">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="230" y="60" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ZpAMi364ARiRGHmZOTd--1" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;labelPerimeter=1;strokeWidth=1;fontSize=13;labelBackgroundColor=none;fillColor=#E8F0FE;strokeColor=#7DA2EC;fontColor=#16294D;" value="Admin" vertex="1">
+          <mxGeometry height="60" width="30" x="90" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="ZpAMi364ARiRGHmZOTd--8" edge="1" parent="1" source="ZpAMi364ARiRGHmZOTd--2" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;endArrow=none;endFill=0;fontColor=#3A4F78;strokeColor=#5876B0;strokeWidth=1.25;" target="ZpAMi364ARiRGHmZOTd--5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ZpAMi364ARiRGHmZOTd--13" edge="1" parent="1" source="ZpAMi364ARiRGHmZOTd--2" style="edgeStyle=none;curved=0;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;endArrow=none;endFill=0;fontColor=#3A4F78;strokeColor=#5876B0;strokeWidth=1.25;" target="ZpAMi364ARiRGHmZOTd--10">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="200" y="150" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ZpAMi364ARiRGHmZOTd--32" edge="1" parent="1" source="ZpAMi364ARiRGHmZOTd--2" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=1;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;endArrow=none;endFill=0;fontColor=#3A4F78;strokeColor=#5876B0;strokeWidth=1.25;" target="ZpAMi364ARiRGHmZOTd--20">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="360" y="160" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ZpAMi364ARiRGHmZOTd--2" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;labelPerimeter=1;strokeWidth=1;fontSize=13;labelBackgroundColor=none;fillColor=#E8F0FE;strokeColor=#7DA2EC;fontColor=#16294D;" value="Faculty" vertex="1">
+          <mxGeometry height="60" width="30" x="90" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="ZpAMi364ARiRGHmZOTd--9" edge="1" parent="1" source="ZpAMi364ARiRGHmZOTd--3" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;endArrow=none;endFill=0;fontColor=#3A4F78;strokeColor=#5876B0;strokeWidth=1.25;" target="ZpAMi364ARiRGHmZOTd--6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ZpAMi364ARiRGHmZOTd--3" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;labelPerimeter=1;strokeWidth=1;fontSize=13;labelBackgroundColor=none;fillColor=#E8F0FE;strokeColor=#7DA2EC;fontColor=#16294D;" value="Student" vertex="1">
+          <mxGeometry height="60" width="30" x="90" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="ZpAMi364ARiRGHmZOTd--4" parent="1" style="ellipse;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#E8F0FE;strokeColor=#7DA2EC;fontColor=#16294D;strokeWidth=1;fontSize=13;" value="Stats of institution-wide information" vertex="1">
+          <mxGeometry height="50" width="160" x="200" y="75" as="geometry" />
+        </mxCell>
+        <mxCell id="ZpAMi364ARiRGHmZOTd--5" parent="1" style="ellipse;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#E8F0FE;strokeColor=#7DA2EC;fontColor=#16294D;strokeWidth=1;fontSize=13;" value="Stats of department-wide information" vertex="1">
+          <mxGeometry height="50" width="160" x="200" y="175" as="geometry" />
+        </mxCell>
+        <mxCell id="ZpAMi364ARiRGHmZOTd--6" parent="1" style="ellipse;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#E8F0FE;strokeColor=#7DA2EC;fontColor=#16294D;strokeWidth=1;fontSize=13;" value="Stats of degree-wide information" vertex="1">
+          <mxGeometry height="50" width="160" x="200" y="275" as="geometry" />
+        </mxCell>
+        <mxCell id="ZpAMi364ARiRGHmZOTd--10" parent="1" style="ellipse;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#E8F0FE;strokeColor=#7DA2EC;fontColor=#16294D;strokeWidth=1;fontSize=13;" value="Send Reports" vertex="1">
+          <mxGeometry height="50" width="120" x="360" y="125" as="geometry" />
+        </mxCell>
+        <mxCell id="ZpAMi364ARiRGHmZOTd--18" edge="1" parent="1" source="ZpAMi364ARiRGHmZOTd--16" style="edgeStyle=none;curved=0;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;dashed=1;fontColor=#3A4F78;strokeColor=#5876B0;strokeWidth=1.25;" target="ZpAMi364ARiRGHmZOTd--10" value="&amp;lt;&amp;lt;extend&amp;gt;&amp;gt;">
+          <mxGeometry relative="1" x="-0.8095" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="565" y="150" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ZpAMi364ARiRGHmZOTd--16" parent="1" style="ellipse;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#E8F0FE;strokeColor=#7DA2EC;fontColor=#16294D;strokeWidth=1;fontSize=13;" value="Unexpected behavior of unowned campaigns" vertex="1">
+          <mxGeometry height="60" width="170" x="480" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="ZpAMi364ARiRGHmZOTd--20" parent="1" style="ellipse;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#E8F0FE;strokeColor=#7DA2EC;fontColor=#16294D;strokeWidth=1;fontSize=13;" value="Receive Reports" vertex="1">
+          <mxGeometry height="50" width="120" x="360" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="ZpAMi364ARiRGHmZOTd--25" edge="1" parent="1" source="ZpAMi364ARiRGHmZOTd--24" style="edgeStyle=none;curved=0;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;dashed=1;fontColor=#3A4F78;strokeColor=#5876B0;strokeWidth=1.25;" target="ZpAMi364ARiRGHmZOTd--10" value="&amp;lt;&amp;lt;extend&amp;gt;&amp;gt;">
+          <mxGeometry relative="1" x="-0.8095" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="565" y="150" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ZpAMi364ARiRGHmZOTd--24" parent="1" style="ellipse;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#E8F0FE;strokeColor=#7DA2EC;fontColor=#16294D;strokeWidth=1;fontSize=13;" value="Enquiries by faculty" vertex="1">
+          <mxGeometry height="40" width="120" x="505" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="ZpAMi364ARiRGHmZOTd--28" edge="1" parent="1" source="ZpAMi364ARiRGHmZOTd--26" style="edgeStyle=none;curved=0;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=1;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;dashed=1;exitX=0;exitY=0;exitDx=0;exitDy=0;fontColor=#3A4F78;strokeColor=#5876B0;strokeWidth=1.25;" target="ZpAMi364ARiRGHmZOTd--10" value="&amp;lt;&amp;lt;extend&amp;gt;&amp;gt;">
+          <mxGeometry relative="1" x="-0.3152" y="8" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ZpAMi364ARiRGHmZOTd--26" parent="1" style="ellipse;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#E8F0FE;strokeColor=#7DA2EC;fontColor=#16294D;strokeWidth=1;fontSize=13;" value="Engagement report of specific campaigns (by admin)" vertex="1">
+          <mxGeometry height="60" width="160" x="490" y="215" as="geometry" />
+        </mxCell>
+        <mxCell id="ZpAMi364ARiRGHmZOTd--30" edge="1" parent="1" source="ZpAMi364ARiRGHmZOTd--29" style="edgeStyle=none;curved=0;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;dashed=1;fontColor=#3A4F78;strokeColor=#5876B0;strokeWidth=1.25;" target="ZpAMi364ARiRGHmZOTd--5" value="&amp;lt;&amp;lt;extend&amp;gt;&amp;gt;">
+          <mxGeometry relative="1" x="-0.1579" y="10" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="280" y="250" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ZpAMi364ARiRGHmZOTd--31" edge="1" parent="1" source="ZpAMi364ARiRGHmZOTd--29" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=1;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;dashed=1;fontColor=#3A4F78;strokeColor=#5876B0;strokeWidth=1.25;" target="ZpAMi364ARiRGHmZOTd--4" value="&amp;lt;&amp;lt;extend&amp;gt;&amp;gt;">
+          <mxGeometry relative="1" x="-0.595" y="-15" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="360" y="180" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ZpAMi364ARiRGHmZOTd--29" parent="1" style="ellipse;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#E8F0FE;strokeColor=#7DA2EC;fontColor=#16294D;strokeWidth=1;fontSize=13;" value="Engagement Graph" vertex="1">
+          <mxGeometry height="40" width="120" x="350" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="ZpAMi364ARiRGHmZOTd--33" parent="1" style="swimlane;swimlaneCorners=1;startSize=0;verticalAlign=bottom;labelBackgroundColor=none;fillColor=#F6F9FF;strokeColor=#C4D4F4;fontColor=#16294D;strokeWidth=1;fontSize=13;" value="Analytics and Reporting" vertex="1">
+          <mxGeometry height="330" width="470" x="190" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="ZpAMi364ARiRGHmZOTd--34" parent="ZpAMi364ARiRGHmZOTd--33" style="ellipse;whiteSpace=wrap;html=1;strokeWidth=1;fontSize=13;labelBackgroundColor=none;fillColor=#E8F0FE;strokeColor=#7DA2EC;fontColor=#16294D;" value="Filter by department, semester, course, year, month, and week." vertex="1">
+          <mxGeometry height="60" width="210" x="250" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="ZpAMi364ARiRGHmZOTd--36" edge="1" parent="1" source="ZpAMi364ARiRGHmZOTd--34" style="edgeStyle=none;curved=0;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;dashed=1;strokeColor=#5876B0;fontColor=#3A4F78;strokeWidth=1.25;" target="ZpAMi364ARiRGHmZOTd--29" value="&amp;lt;&amp;lt;extend&amp;gt;&amp;gt;">
+          <mxGeometry relative="1" x="0.25" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="410" y="320" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
