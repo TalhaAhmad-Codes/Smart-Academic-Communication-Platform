@@ -1,0 +1,100 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Remove="Features\Academic\Admin\**" />
+    <Compile Remove="Features\Academic\Attendance\**" />
+    <Compile Remove="Features\Academic\CourseAssignment\**" />
+    <Compile Remove="Features\Academic\CourseEnrollment\**" />
+    <Compile Remove="Features\Academic\Course\**" />
+    <Compile Remove="Features\Academic\Department\**" />
+    <Compile Remove="Features\Academic\ExamResult\**" />
+    <Compile Remove="Features\Academic\Exam\**" />
+    <Compile Remove="Features\Academic\Faculty\**" />
+    <Compile Remove="Features\Academic\Institution\**" />
+    <Compile Remove="Features\Academic\Student\**" />
+    <Content Remove="Features\Academic\Admin\**" />
+    <Content Remove="Features\Academic\Attendance\**" />
+    <Content Remove="Features\Academic\CourseAssignment\**" />
+    <Content Remove="Features\Academic\CourseEnrollment\**" />
+    <Content Remove="Features\Academic\Course\**" />
+    <Content Remove="Features\Academic\Department\**" />
+    <Content Remove="Features\Academic\ExamResult\**" />
+    <Content Remove="Features\Academic\Exam\**" />
+    <Content Remove="Features\Academic\Faculty\**" />
+    <Content Remove="Features\Academic\Institution\**" />
+    <Content Remove="Features\Academic\Student\**" />
+    <EmbeddedResource Remove="Features\Academic\Admin\**" />
+    <EmbeddedResource Remove="Features\Academic\Attendance\**" />
+    <EmbeddedResource Remove="Features\Academic\CourseAssignment\**" />
+    <EmbeddedResource Remove="Features\Academic\CourseEnrollment\**" />
+    <EmbeddedResource Remove="Features\Academic\Course\**" />
+    <EmbeddedResource Remove="Features\Academic\Department\**" />
+    <EmbeddedResource Remove="Features\Academic\ExamResult\**" />
+    <EmbeddedResource Remove="Features\Academic\Exam\**" />
+    <EmbeddedResource Remove="Features\Academic\Faculty\**" />
+    <EmbeddedResource Remove="Features\Academic\Institution\**" />
+    <EmbeddedResource Remove="Features\Academic\Student\**" />
+    <None Remove="Features\Academic\Admin\**" />
+    <None Remove="Features\Academic\Attendance\**" />
+    <None Remove="Features\Academic\CourseAssignment\**" />
+    <None Remove="Features\Academic\CourseEnrollment\**" />
+    <None Remove="Features\Academic\Course\**" />
+    <None Remove="Features\Academic\Department\**" />
+    <None Remove="Features\Academic\ExamResult\**" />
+    <None Remove="Features\Academic\Exam\**" />
+    <None Remove="Features\Academic\Faculty\**" />
+    <None Remove="Features\Academic\Institution\**" />
+    <None Remove="Features\Academic\Student\**" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="AspNetCore.HealthChecks.NpgSql" Version="8.0.2" />
+    <PackageReference Include="AspNetCore.HealthChecks.Redis" Version="8.0.1" />
+    <PackageReference Include="BCrypt.Net-Next" Version="4.2.0" />
+    <PackageReference Include="FluentAssertions" Version="8.10.0" />
+    <PackageReference Include="FluentValidation" Version="8.6.3" />
+    <PackageReference Include="FluentValidation.DependencyInjectionExtensions" Version="8.6.3" />
+    <PackageReference Include="Hangfire.AspNetCore" Version="1.8.23" />
+    <PackageReference Include="Hangfire.Core" Version="1.8.23" />
+    <PackageReference Include="Hangfire.PostgreSql" Version="1.21.1" />
+    <PackageReference Include="MailKit" Version="4.17.0" />
+    <PackageReference Include="Mapster" Version="7.4.0" />
+    <PackageReference Include="Mapster.DependencyInjection" Version="1.0.1" />
+    <PackageReference Include="MediatR" Version="8.1.0" />
+    <PackageReference Include="MediatR.Extensions.Microsoft.DependencyInjection" Version="8.1.0" />
+    <PackageReference Include="Microsoft.AspNetCore.Authentication.JwtBearer" Version="8.0.28" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore" Version="8.0.28" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="8.0.28">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+    </PackageReference>
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Tools" Version="8.0.28">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+    </PackageReference>
+    <PackageReference Include="MimeKit" Version="4.17.0" />
+    <PackageReference Include="Moq" Version="4.20.72" />
+    <PackageReference Include="Npgsql.EntityFrameworkCore.PostgreSQL" Version="8.0.11" />
+    <PackageReference Include="NUnit" Version="4.6.1" />
+    <PackageReference Include="Serilog.AspNetCore" Version="8.0.3" />
+    <PackageReference Include="Serilog.Sinks.Console" Version="6.1.1" />
+    <PackageReference Include="Serilog.Sinks.File" Version="7.0.0" />
+    <PackageReference Include="StackExchange.Redis" Version="2.13.17" />
+    <PackageReference Include="Swashbuckle.AspNetCore" Version="6.6.2" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="Features\Dashboard\Admin\" />
+    <Folder Include="Features\Dashboard\FacultyMember\" />
+    <Folder Include="Features\Dashboard\Student\" />
+    <Folder Include="Features\Dashboard\Shared\" />
+    <Folder Include="Tests\" />
+  </ItemGroup>
+
+</Project>
