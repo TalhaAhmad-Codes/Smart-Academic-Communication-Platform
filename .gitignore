@@ -108,8 +108,8 @@ packages/
 # Entity Framework
 *.edmx.diagram
 
-# Optional
-**/Migrations/
+# Misc
+backend/Migrations/
 
 # =========================================================
 # PYTHON / AI LAYER
