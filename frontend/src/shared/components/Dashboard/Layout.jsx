@@ -15,6 +15,7 @@ const FOOTER_DATA = {
 
 const Layout = ({ role, theme, setTheme }) => {
   const location = useLocation();
+  const isAcademicRoute = /\/academic\/?$/.test(location.pathname);
   const user = {
     name: "Alex Morgan",
     email: "@sacp.edu",
@@ -64,7 +65,7 @@ const Layout = ({ role, theme, setTheme }) => {
               </motion.div>
             </AnimatePresence>
           </div>
-          <DashboardFooter data={FOOTER_DATA} />
+          {!isAcademicRoute && <DashboardFooter data={FOOTER_DATA} />}
         </main>
       </div>
     </div>
