@@ -15,10 +15,5 @@ export default function Academic({ role }) {
 
   if (!Page) return null;
 
-  return (
-    <Page
-      data={academicByRole[normalizedRole]}
-      role={normalizedRole}
-    />
-  );
+  return <Page data={academicByRole[normalizedRole]} role={normalizedRole} />;
 }

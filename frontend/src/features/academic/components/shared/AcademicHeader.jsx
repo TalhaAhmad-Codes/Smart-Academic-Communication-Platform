@@ -1,5 +1,4 @@
 import { CalendarDays } from "lucide-react";
-import academicHeaderArt from "../../../../assets/academicHeaderArt.svg";
 
 export default function AcademicHeader({ role, data }) {
   if (role === "student") {
@@ -9,7 +8,7 @@ export default function AcademicHeader({ role, data }) {
           <p className="mb-1 text-xs font-semibold uppercase tracking-wider opacity-85">
             Student workspace
           </p>
-          <h1 className="m-0 text-xl font-bold sm:text-2xl">
+          <h1 className="m-0 text-xl font-bold leading-tight sm:text-2xl">
             Academic Data
           </h1>
           <p className="mb-0 mt-1 text-xs opacity-90">
@@ -35,7 +34,7 @@ export default function AcademicHeader({ role, data }) {
         <p className="mb-1 text-xs font-semibold uppercase tracking-wider opacity-85">
           {data.workspace}
         </p>
-        <h1 className="m-0 text-2xl font-bold sm:text-3xl">
+        <h1 className="m-0 text-2xl font-bold leading-tight sm:text-3xl">
           Academic Data
         </h1>
         <p className="mb-0 mt-1.5 text-xs leading-relaxed opacity-95">
@@ -46,12 +45,6 @@ export default function AcademicHeader({ role, data }) {
           {data.term}
         </p>
       </div>
-      <img
-        src={academicHeaderArt}
-        alt=""
-        aria-hidden="true"
-        className="pointer-events-none absolute right-4 top-1/2 hidden h-auto w-64 -translate-y-1/2 sm:block"
-      />
-    </header> 
+    </header>
   );
 }

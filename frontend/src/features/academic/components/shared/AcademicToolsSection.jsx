@@ -29,8 +29,10 @@ const iconStyles = {
   rose: "bg-rose-50 text-rose-600 dark:bg-rose-500/15 dark:text-rose-300",
 };
 
-export default function AcademicToolsSection({ data }) {
-  if (data.tools.length === 0) {
+export default function AcademicToolsSection({ data = {} }) {
+  const tools = Array.isArray(data?.tools) ? data.tools : [];
+
+  if (tools.length === 0) {
     return null;
   }
 
@@ -44,20 +46,24 @@ export default function AcademicToolsSection({ data }) {
           id="academic-tools-heading"
           className="m-0 text-base font-semibold text-primary-text"
         >
-          {data.toolsHeading}
+          {data?.toolsHeading || "Academic tools"}
         </h2>
         <span className="text-xs text-secondary-text">
-          {data.tools.length} tools
+          {tools.length} tools
         </span>
       </div>
       <div className="grid grid-cols-1 gap-2.5 sm:grid-cols-2 lg:grid-cols-3">
-        {data.tools.map((tool) => {
-          const Icon = icons[tool.icon];
+        {tools.map((tool) => {
+          const Icon = icons[tool.icon] || BookOpen;
+          const iconStyle = iconStyles[tool.color] || iconStyles.blue;
 
           return (
-            <article key={tool.title} className="card relative min-h-20 rounded-xl p-3">
+            <article
+              key={tool.title}
+              className="card relative min-h-20 rounded-xl p-3"
+            >
               <div
-                className={`flex h-8 w-8 shrink-0 items-center justify-center rounded-lg ${iconStyles[tool.color]}`}
+                className={`flex h-8 w-8 shrink-0 items-center justify-center rounded-lg ${iconStyle}`}
               >
                 <Icon size={17} aria-hidden="true" />
               </div>
@@ -86,9 +92,9 @@ export default function AcademicToolsSection({ data }) {
           <CalendarDays size={16} aria-hidden="true" />
         </span>
         <div className="flex min-w-0 flex-col gap-0.5">
-          <strong className="text-xs font-semibold">{data.term}</strong>
+          <strong className="text-xs font-semibold">{data?.term}</strong>
           <span className="text-xs text-secondary-text">
-            {data.termDescription}
+            {data?.termDescription}
           </span>
         </div>
       </section>

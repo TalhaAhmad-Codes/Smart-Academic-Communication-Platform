@@ -6,13 +6,6 @@ import Sidebar from "@shared/components/Dashboard/Sidebar";
 import DashboardNavbar from "@shared/components/Dashboard/DashboardNavbar";
 import DashboardFooter from "./DashboardFooter";
 
-const FOOTER_DATA = {
-  title: "SACP Portal",
-  version: "v1.0.0",
-  links: ["Privacy", "Terms", "Support"],
-  sla: "99.9% Uptime",
-};
-
 const Layout = ({ role, theme, setTheme }) => {
   const location = useLocation();
   const isAcademicRoute = /\/academic\/?$/.test(location.pathname);
@@ -65,7 +58,7 @@ const Layout = ({ role, theme, setTheme }) => {
               </motion.div>
             </AnimatePresence>
           </div>
-          {!isAcademicRoute && <DashboardFooter data={FOOTER_DATA} />}
+          {!isAcademicRoute && <DashboardFooter />}
         </main>
       </div>
     </div>
