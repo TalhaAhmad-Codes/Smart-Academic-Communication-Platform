@@ -1,0 +1,4 @@
+# For Dummy data generation
+faker>=40.83.0
+polyfactory>=3.5.0
+mimesis>=23.0.0
