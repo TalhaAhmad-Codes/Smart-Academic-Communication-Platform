@@ -1,4 +1,7 @@
-﻿using Backend.Features.Academic.Models.Departments;
+﻿using Backend.Features.Academic.Models.Attendances;
+using Backend.Features.Academic.Models.CourseAssignments;
+using Backend.Features.Academic.Models.Departments;
+using Backend.Features.Academic.Models.Exams;
 using Backend.Features.Academic.Models.FacultyMembers.Enums;
 using Backend.Features.Users.Models;
 using Backend.Shared.Common.Entities;
@@ -20,5 +23,9 @@ namespace Backend.Features.Academic.Models.FacultyMembers
 
         public Guid DepartmentId { get; set; }
         public Department Department { get; set; }
+
+        public ICollection<CourseAssignment> CourseAssignments { get; set; }
+        public ICollection<Attendance> Attendances { get; set; }
+        public ICollection<Exam> Exams { get; set; }
     }
 }

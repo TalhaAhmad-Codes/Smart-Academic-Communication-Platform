@@ -45,6 +45,9 @@
         public static string Removed(string property) =>
             $"{property} has been removed successfully.";
 
+        public static string MustPresentDate(string property) =>
+            $"{property} can only be set to today.";
+
         public static string MustPastDate(string property) =>
             $"{property} can only be set to past.";
 

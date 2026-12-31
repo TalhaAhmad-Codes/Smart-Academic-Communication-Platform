@@ -22,7 +22,7 @@ namespace Backend.Features.Academic.Models.Students.Queries.GetStudents
                 .When(s => s.RegistrationNumber is not null);
 
             // Enrollment Date
-            this.NullableDateRange(
+            this.NullablePastOrPresentDateRange(
                 s => s.FromEnrollmentDate,
                 s => s.ToEnrollmentDate,
                 "Enrollment Date"

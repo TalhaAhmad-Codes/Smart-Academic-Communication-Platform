@@ -1,5 +1,8 @@
-﻿using Backend.Features.Academic.Models.CourseEnrollments;
+﻿using Backend.Features.Academic.Models.Attendances;
+using Backend.Features.Academic.Models.CourseAssignments;
+using Backend.Features.Academic.Models.CourseEnrollments;
 using Backend.Features.Academic.Models.Degrees;
+using Backend.Features.Academic.Models.Exams;
 using Backend.Shared.Common.Entities;
 
 namespace Backend.Features.Academic.Models.Courses
@@ -15,5 +18,8 @@ namespace Backend.Features.Academic.Models.Courses
         public Degree Degree { get; set; }
 
         public ICollection<CourseEnrollment> CourseEnrollments { get; set; }
+        public ICollection<CourseAssignment> CourseAssignments { get; set; }
+        public ICollection<Attendance> Attendances { get; set; }
+        public ICollection<Exam> Exams { get; set; }
     }
 }

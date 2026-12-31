@@ -1,8 +1,11 @@
 using Backend.Features.Academic.Models.Admins;
+using Backend.Features.Academic.Models.Attendances;
+using Backend.Features.Academic.Models.CourseAssignments;
 using Backend.Features.Academic.Models.CourseEnrollments;
 using Backend.Features.Academic.Models.Courses;
 using Backend.Features.Academic.Models.Degrees;
 using Backend.Features.Academic.Models.Departments;
+using Backend.Features.Academic.Models.Exams;
 using Backend.Features.Academic.Models.FacultyMembers;
 using Backend.Features.Academic.Models.Institutions;
 using Backend.Features.Academic.Models.Sessions;
@@ -38,10 +41,9 @@ namespace Backend.Infrastructure.Persistence
         public DbSet<Session> Sessions => Set<Session>();
         public DbSet<Course> Courses => Set<Course>();
         public DbSet<CourseEnrollment> CourseEnrollments => Set<CourseEnrollment>();
-        /*public DbSet<CourseAssignment> CourseAssignments => Set<CourseAssignment>();
+        public DbSet<CourseAssignment> CourseAssignments => Set<CourseAssignment>();
         public DbSet<Attendance> Attendances => Set<Attendance>();
         public DbSet<Exam> Exams => Set<Exam>();
-        public DbSet<ExamResult> ExamResults => Set<ExamResult>();
-        public DbSet<Lecture> Lectures => Set<Lecture>();*/
+        //public DbSet<ExamResult> ExamResults => Set<ExamResult>();
     }
 }

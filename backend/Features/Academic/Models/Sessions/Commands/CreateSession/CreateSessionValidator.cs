@@ -13,7 +13,7 @@ namespace Backend.Features.Academic.Models.Sessions.Commands.CreateSession
                 .RequiredString("Name", MinValue.SessionName, MaxValue.SessionName);
 
             // Start & End Dates
-            RuleFor(s => s.StartDate).PastOrPresentDate("Start Date");
+            RuleFor(s => s.StartDate).MustPastOrPresentDate("Start Date");
 
             RuleFor(s => s.EndDate)
                 .GreaterThan(s => s.StartDate)

@@ -1,4 +1,5 @@
-﻿using Backend.Features.Academic.Models.CourseEnrollments;
+﻿using Backend.Features.Academic.Models.Attendances;
+using Backend.Features.Academic.Models.CourseEnrollments;
 using Backend.Features.Academic.Models.Degrees;
 using Backend.Features.Academic.Models.Departments;
 using Backend.Features.Academic.Models.Students.Enums;
@@ -28,5 +29,6 @@ namespace Backend.Features.Academic.Models.Students
         public Degree Degree { get; set; }
 
         public ICollection<CourseEnrollment> CourseEnrollments { get; set; }
+        public ICollection<Attendance> Attendances { get; set; }
     }
 }

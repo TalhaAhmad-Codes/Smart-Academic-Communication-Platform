@@ -18,7 +18,7 @@ namespace Backend.Features.Academic.Models.FacultyMembers.Queries.GetFacultyMemb
             RuleFor(f => f.Role!.Value).InEnum().When(f => f.Role.HasValue);
 
             // Date of Joining
-            this.NullableDateRange(
+            this.NullablePastOrPresentDateRange(
                 f => f.FromDateOfJoining,
                 f => f.ToDateOfJoining,
                 "Date of Joining"

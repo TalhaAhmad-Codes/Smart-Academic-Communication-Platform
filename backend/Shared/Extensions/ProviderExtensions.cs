@@ -22,10 +22,10 @@ public static class ProviderExtensions
         services.AddScoped<ISessionProvider, SessionProvider>();
         services.AddScoped<ICourseProvider, CourseProvider>();
         services.AddScoped<ICourseEnrollmentProvider, CourseEnrollmentProvider>();
-        /*services.AddScoped<ICourseAssignmentProvider, CourseAssignmentProvider>();
+        services.AddScoped<ICourseAssignmentProvider, CourseAssignmentProvider>();
+        services.AddScoped<IAttendanceProvider, AttendanceProvider>();
         services.AddScoped<IExamProvider, ExamProvider>();
-        services.AddScoped<IExamResultProvider, ExamResultProvider>();
-        services.AddScoped<ILectureProvider, LectureProvider>();*/
+        //services.AddScoped<IExamResultProvider, ExamResultProvider>();
 
         return services;
     }

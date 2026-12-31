@@ -19,7 +19,7 @@ namespace Backend.Features.Academic.Models.FacultyMembers.Commands.CreateFaculty
             RuleFor(f => f.Role).InEnum();
 
             // DoJ
-            RuleFor(f => f.DateOfJoining).PastOrPresentDate("Date of Joining");
+            RuleFor(f => f.DateOfJoining).MustPastOrPresentDate("Date of Joining");
 
             // User Id
             RuleFor(f => f.UserId)

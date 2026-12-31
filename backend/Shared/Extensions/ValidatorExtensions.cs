@@ -78,7 +78,18 @@ namespace Backend.Shared.Extensions
         }
 
         // For Date Ranges
-        public static IRuleBuilderOptions<T, DateOnly> PastOrPresentDate<T>(
+        public static IRuleBuilderOptions<T, DateOnly> MustPresentDate<T>(
+            this IRuleBuilder<T, DateOnly> ruleBuilder,
+            string property
+        )
+            where T : notnull
+        {
+            return ruleBuilder
+                .Must(d => d == DateOnly.FromDateTime(DateTime.UtcNow))
+                .WithMessage(Message.MustPresentDate(property));
+        }
+
+        public static IRuleBuilderOptions<T, DateOnly> MustPastOrPresentDate<T>(
             this IRuleBuilder<T, DateOnly> ruleBuilder,
             string property
         )
@@ -89,7 +100,7 @@ namespace Backend.Shared.Extensions
                 .WithMessage(Message.MustPastOrPresentDate(property));
         }
 
-        public static IRuleBuilderOptions<T, DateOnly> PresentOrFutureDate<T>(
+        public static IRuleBuilderOptions<T, DateOnly> MustPresentOrFutureDate<T>(
             this IRuleBuilder<T, DateOnly> ruleBuilder,
             string property
         )
@@ -100,7 +111,8 @@ namespace Backend.Shared.Extensions
                 .WithMessage(Message.MustPresentOrFutureDate(property));
         }
 
-        public static void NullableDateRange<T>(
+        // From <= Now && To <= Now -----> Checks past date range inclusive manner
+        public static void NullablePastOrPresentDateRange<T>(
             this AbstractValidator<T> validator,
             Expression<Func<T, DateOnly?>> fromDate,
             Expression<Func<T, DateOnly?>> toDate,
@@ -110,13 +122,13 @@ namespace Backend.Shared.Extensions
             // From Date
             validator
                 .RuleFor(fromDate)
-                .LessThanOrEqualTo(DateOnly.FromDateTime(DateTime.UtcNow))
+                .LessThanOrEqualTo(DateTime.UtcNow.ToDateOnly())
                 .WithMessage(Message.MustPastOrPresentDate($"From {property}"));
 
             // To Date
             validator
                 .RuleFor(toDate)
-                .LessThanOrEqualTo(DateOnly.FromDateTime(DateTime.UtcNow))
+                .LessThanOrEqualTo(DateTime.UtcNow.ToDateOnly())
                 .WithMessage(Message.MustPastOrPresentDate($"To {property}"));
 
             // Range of these dates
@@ -133,20 +145,38 @@ namespace Backend.Shared.Extensions
                 });
         }
 
-        //public static void InclusiveDateRange<T>(
-        //    this AbstractValidator<T> validator,
-        //    Expression<Func<T, DateOnly>> fromDate,
-        //    Expression<Func<T, DateOnly>> toDate,
-        //    string prop1,
-        //    string prop2
-        //)
-        //    where T : notnull
-        //{
-        //    // Range of these dates
-        //    validator
-        //        .RuleFor(toDate)
-        //        .GreaterThanOrEqualTo(i => fromDate.Compile()(i))
-        //        .WithMessage(Message.ProperRangeInclusive($"Both {prop1} and {prop2}"));
-        //}
+        // For Integer Ranges
+        public static void NullablePositiveInclusiveRange<T>(
+            this AbstractValidator<T> validator,
+            Expression<Func<T, int?>> minValue,
+            Expression<Func<T, int?>> maxValue,
+            string property
+        )
+        {
+            // Min
+            validator
+                .RuleFor(minValue)
+                .GreaterThan(0)
+                .WithMessage(Message.ZeroOrLess($"Min {property}"));
+
+            // Max
+            validator
+                .RuleFor(maxValue)
+                .GreaterThan(0)
+                .WithMessage(Message.ZeroOrLess($"Max {property}"));
+
+            // Range of these values
+            validator
+                .RuleFor(maxValue)
+                .GreaterThanOrEqualTo(i => minValue.Compile()(i))
+                .WithMessage(Message.ProperRangeInclusive(property))
+                .When(i =>
+                {
+                    var min = minValue.Compile()(i);
+                    var max = maxValue.Compile()(i);
+
+                    return min.HasValue && max.HasValue;
+                });
+        }
     }
 }

@@ -15,7 +15,7 @@ namespace Backend.Features.Academic.Models.Sessions.Queries.GetSessions
 
             // Date
             RuleFor(s => s.FromDate!.Value)
-                .PastOrPresentDate("From Date")
+                .MustPastOrPresentDate("From Date")
                 .When(s => s.FromDate.HasValue);
 
             RuleFor(s => s.ToDate)

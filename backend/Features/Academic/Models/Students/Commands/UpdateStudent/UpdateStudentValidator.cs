@@ -25,7 +25,7 @@ namespace Backend.Features.Academic.Models.Students.Commands.UpdateStudent
                 .When(s => s.RegistrationNumber is not null);
 
             // Enrollment Date
-            RuleFor(s => s.EnrollmentDate).PastOrPresentDate("Enrollment Date");
+            RuleFor(s => s.EnrollmentDate).MustPastOrPresentDate("Enrollment Date");
 
             // Academic Status
             RuleFor(s => s.AcademicStatus).InEnum();
